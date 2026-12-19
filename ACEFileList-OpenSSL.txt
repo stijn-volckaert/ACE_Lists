@@ -16,7 +16,7 @@
 # > Anything behind a '#' char is ignored                                                          #
 #                                                                                                  #
 ####################################################################################################
-ACE_20261219_A
+ACE_20261219_B
 
 ##################################################################################################################################
 # Filename              Size            MD5 Hash                                Identifier                              Hacked?  #
@@ -2081,6 +2081,7 @@ UDEMO.DLL				200192			042C3459B28AAF0E6576C3BA8735C86E		UT v469f - RC7 - 64-bit
 UDEMO.DLL				459264			E9788E02DD40FC4F417C2BAC3822B715		UT v469f - RC7 - WinXP
 UDEMO.SO				265860			CA96D28F1F2BA3B0A915DE09AADAA99D		UT v469f - RC7 - Linux x86
 UDEMO.DLL				565248			B62F91E3F362E2053272D0E707320B66		UT v469f - RC8
+UDEMO.U					432962			7371748B1C4A477A3EC7F3F641EBE61D		UT v469f - RC8
 UDEMO.DLL				200192			664F5FB49DF1DDBF049C5CBA1649D1A6		UT v469f - RC8 - 64-bit
 UDEMO.DLL				459264			5447302C06A4DAA208A7134F8638F7BC		UT v469f - RC8 - WinXP
 UDEMO.SO				272744			9B89684073CF11E8861AEE2D9F27EAD6		UT v469f - RC8 - Linux amd64
@@ -2680,4 +2681,4 @@ XOPENGLDRV.SO			691684			F387CC5EDFC852C30ABD2B23650EF9B3		UT v469f - RC8 - Linu
 ##################################################################################################################################
 # Signature                                                                                                                      #
 ##################################################################################################################################
-MDwCHBhIGaddV3vrSy55hzwhELYA/62dVTugLC/efnQCHH7FOEXLIPC7i+DKAsuJXpa/747B+sC3sdJQEng=
+MD0CHBXK+5qKF6V8S/kmzIN+IR+NGVXkIdDZzPbp8GUCHQCuEbDU78k3CzeK6KS1DxkMd8kL6ZvxrJNrjaE5
